@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tilal Binghatti | Ghaderi Realty Dubai</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+    <!-- AOS CSS for Scroll Animations -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        ghaderi: {
+                            blue: '#0f1433',     /* Deep Luxury Dark Blue */
+                            white: '#FFFFFF',    /* Crisp Pure White */
+                            accent: '#F3F4F6',   /* Ultra Soft Gray Accent */
+                            gold: '#C5A880'      /* Subtle premium champagne highlight */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .premium-border {
+            border-color: rgba(15, 20, 51, 0.08);
+        }
+        .luxury-shadow {
+            box-shadow: 0 30px 60px -15px rgba(15, 20, 51, 0.2);
+        }
+        .deep-gradient {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+    </style>
+</head>
+<body class="font-sans text-ghaderi-blue bg-ghaderi-white selection:bg-ghaderi-blue selection:text-white antialiased overflow-x-hidden">
+
+    <!-- Wrapper for Hero & Form to handle Desktop Absolute Positioning -->
+    <div class="relative w-full bg-gray-50 lg:bg-transparent">
+        
+        <!-- Header Section (Fully Transparent at top left to protect logo) -->
+        <header class="absolute top-0 left-0 w-full z-50 py-6 px-6 md:px-12" data-aos="fade-down">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+                <!-- Brand Logos with Text Fallbacks -->
+                <div class="flex items-center gap-6">
+                    <!-- Ghaderi Brand Element -->
+                    <div class="flex items-center gap-3 border-r border-white/30 pr-6">
+                        <img src="https://lh3.googleusercontent.com/d/13_Z7GMRkv6uydtsQK28LF8O1QeKEybww" alt="Ghaderi Realty Dubai" class="h-10 w-auto object-contain" onerror="this.style.display='none'; document.getElementById('ghaderiTextBrand').classList.remove('hidden');">
+                        <div id="ghaderiTextBrand" class="hidden">
+                            <span class="font-serif text-lg md:text-xl font-bold tracking-wider text-white uppercase">
+                                GHADERI
+                            </span>
+                            <span class="block text-[8px] tracking-[0.25em] text-ghaderi-gold uppercase font-semibold">
+                                REALTY DUBAI
+                            </span>
+                        </div>
+                    </div>
+                    <!-- Tilal Binghatti Identifier Element -->
+                    <div class="flex items-center gap-2">
+                        <img src="https://lh3.googleusercontent.com/d/1Z38HmJ14v4F1kiC2nOFzC4SCXZ--s4af" alt="Tilal Binghatti" class="h-8 w-auto object-contain" onerror="this.style.display='none'; document.getElementById('tilalTextBrand').classList.remove('hidden');">
+                        <div id="tilalTextBrand" class="hidden">
+                            <span class="text-xs font-semibold tracking-widest text-gray-200 uppercase block">Presenting</span>
+                            <span class="text-sm font-serif font-bold text-white tracking-wide">Tilal Binghatti</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-2 text-xs text-white font-medium bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">
+                    <span class="inline-block w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                    Exclusive Pre-Launch
+                </div>
+            </div>
+        </header>
+
+        <!-- [HERO VISUAL SECTION] -->
+        <!-- min-h-[60svh] prevents mobile extreme zoom, min-h-[100svh] keeps desktop fullscreen -->
+        <main class="relative w-full min-h-[60svh] lg:min-h-[100svh] flex flex-col justify-end lg:justify-center pt-40 lg:pt-32 pb-2 lg:pb-12 px-4 md:px-12 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/d/1ju7WUPO14ghNEP7_PIgSEIHWtH9vXwbX');">
+            
+            <!-- Mobile Gradient Overlay (Bottom Up - specifically targeting the lower portion) -->
+            <div class="absolute bottom-0 left-0 w-full h-[65%] bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent lg:hidden"></div>
+            
+            <!-- Desktop Gradient Overlay (Masked to keep top-left logo completely clear) -->
+            <div class="hidden lg:block absolute inset-0" style="background: linear-gradient(to right, rgba(15,20,51,0.95) 0%, rgba(15,20,51,0.5) 45%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 15%, black 35%); mask-image: linear-gradient(to bottom, transparent 0%, transparent 15%, black 35%);"></div>
+            
+            <div class="max-w-7xl mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                
+                <!-- Left Column: Content Copy -->
+                <div class="lg:col-span-7 space-y-2 lg:space-y-6 text-center lg:text-left" data-aos="fade-up" data-aos-delay="100">
+                    <span class="inline-block bg-ghaderi-gold text-ghaderi-blue text-[8px] lg:text-[10px] font-bold uppercase tracking-[0.2em] px-2 py-1 lg:px-4 lg:py-1.5 rounded shadow-sm">
+                        First-Ever Villa Masterplan
+                    </span>
+                    
+                    <h1 class="font-serif text-[22px] sm:text-[28px] md:text-5xl lg:text-6xl text-white leading-tight tracking-tight drop-shadow-md">
+                        Tilal Binghatti — <br>
+                        <span class="italic text-white font-normal">Download the Official Brochure</span>
+                    </h1>
+                    
+                    <p class="text-gray-200 text-[9px] sm:text-base md:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 drop-shadow-md">
+                        Floor plans, the full price list, and the payment schedule for Binghatti's first-ever villa community. Fill in your details and download instantly.
+                    </p>
+
+                    <p class="text-[7.5px] sm:text-[10px] lg:text-xs text-white font-medium uppercase tracking-wider bg-white/10 backdrop-blur-md inline-block px-2 py-1 lg:px-4 lg:py-2 rounded border border-white/20">
+                        Phase 1 · 188 villas · From AED 4,300,000 · Handover December 2028
+                    </p>
+                </div>
+
+                <!-- Empty space for desktop form overlay -->
+                <div class="hidden lg:block lg:col-span-5"></div>
+            </div>
+        </main>
+
+        <!-- [HERO FORM SECTION] -->
+        <!-- Flows below image on mobile, absolute positioned perfectly on desktop -->
+        <section class="w-full lg:absolute lg:inset-0 lg:z-20 pointer-events-none">
+            <div class="max-w-7xl mx-auto w-full h-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center px-4 md:px-12 py-10 lg:py-0">
+                
+                <!-- Empty space to align form to the right on desktop -->
+                <div class="hidden lg:block lg:col-span-7"></div>
+                
+                <!-- Right Column: Lead Form Card -->
+                <div class="lg:col-span-5 w-full max-w-md mx-auto lg:max-w-none pointer-events-auto" data-aos="fade-up" data-aos-delay="300">
+                    <div id="heroFormContainer" class="bg-white border border-gray-100 rounded-3xl p-6 sm:p-8 luxury-shadow relative overflow-hidden transition-all duration-500">
+                        <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-ghaderi-blue to-ghaderi-gold"></div>
+                        
+                        <div id="heroFormHeader" class="mb-6 text-center lg:text-left">
+                            <h2 class="font-serif text-2xl text-ghaderi-blue font-bold">Secure Digital Copy</h2>
+                            <p class="text-sm text-gray-500 mt-1">Please enter your verification parameters to initiate direct secure transfer.</p>
+                        </div>
+
+                        <!-- Hero Form Component -->
+                        <form id="heroForm" class="space-y-4 font-sans">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:grid-cols-1">
+                                <div>
+                                    <label class="block text-xs font-bold text-ghaderi-blue uppercase tracking-wider mb-1.5" for="heroName">Full name</label>
+                                    <input type="text" id="heroName" required placeholder="John Doe" 
+                                        class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-ghaderi-blue focus:ring-1 focus:ring-ghaderi-blue outline-none transition text-sm">
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold text-ghaderi-blue uppercase tracking-wider mb-1.5" for="heroEmail">Email address</label>
+                                    <input type="email" id="heroEmail" required placeholder="john@example.com" 
+                                        class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-ghaderi-blue focus:ring-1 focus:ring-ghaderi-blue outline-none transition text-sm">
+                                </div>
+                            </div>
+
+                            <!-- Phone field with prioritized UK and UAE Country Codes -->
+                            <div>
+                                <label class="block text-xs font-bold text-ghaderi-blue uppercase tracking-wider mb-1.5" for="heroPhone">Phone number</label>
+                                <div class="flex gap-2">
+                                    <select id="heroCountryCode" required class="w-[38%] sm:w-auto flex-shrink-0 text-ellipsis overflow-hidden px-2 sm:px-3 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-sm cursor-pointer focus:border-ghaderi-blue">
+                                        <option value="+44">🇬🇧 UK (+44)</option>
+                                        <option value="+971" selected>🇦🇪 UAE (+971)</option>
+                                        <option value="" disabled>──────────</option>
+                                        <option value="+1">🇺🇸 US (+1)</option>
+                                        <option value="+1">🇨🇦 Canada (+1)</option>
+                                        <option value="+49">🇩🇪 Germany (+49)</option>
+                                        <option value="+33">🇫🇷 France (+33)</option>
+                                        <option value="+91">🇮🇳 India (+91)</option>
+                                        <option value="+92">🇵🇰 Pakistan (+92)</option>
+                                        <option value="+966">🇸🇦 Saudi Arabia (+966)</option>
+                                        <option value="+974">🇶🇦 Qatar (+974)</option>
+                                        <option value="+968">🇴🇲 Oman (+968)</option>
+                                        <option value="+965">🇰🇼 Kuwait (+965)</option>
+                                        <option value="+973">🇧🇭 Bahrain (+973)</option>
+                                    </select>
+                                    <input type="tel" id="heroPhone" required placeholder="50 123 4567" 
+                                        class="w-full flex-1 px-3 sm:px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-ghaderi-blue focus:ring-1 focus:ring-ghaderi-blue outline-none transition text-sm">
+                                </div>
+                            </div>
+
+                            <!-- Dynamic GDPR Checkbox block -->
+                            <div id="heroGdprContainer" class="hidden mt-2 p-3 bg-gray-50 rounded-xl border border-gray-100 transition-all duration-300">
+                                <label class="flex items-start gap-2.5 cursor-pointer">
+                                    <input type="checkbox" id="heroGdprConsent" class="mt-1 rounded border-gray-300 text-ghaderi-blue focus:ring-ghaderi-blue h-4 w-4">
+                                    <span class="text-[11px] text-gray-500 leading-relaxed">
+                                        I consent to Ghaderi Realty storing my contact details and contacting me regarding Tilal Binghatti under GDPR guidelines.
+                                    </span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="w-full bg-ghaderi-blue hover:bg-slate-800 text-white font-bold py-4 px-6 rounded-xl transition duration-300 shadow-md flex items-center justify-center gap-3 mt-4">
+                                <span>Download the Brochure</span>
+                                <i class="fa-solid fa-arrow-down-long text-xs"></i>
+                            </button>
+                        </form>
+
+                        <p id="heroDisclaimerText" class="text-[11px] text-gray-500 mt-4 leading-relaxed italic text-center lg:text-left">
+                            Your download unlocks instantly. One of our licensed advisors will also reach out by phone or email to answer your questions — no pressure, no chasing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- [PHOTO LOOKBOOK SECTION] -->
+    <section class="py-20 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto space-y-12">
+            <div class="text-center space-y-4" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-ghaderi-gold">The Tilal Gallery</span>
+                <h2 class="font-serif text-3xl md:text-5xl text-ghaderi-blue">Visualize your luxury sanctuary</h2>
+                <p class="text-gray-500 text-sm max-w-lg mx-auto">Immersive architectural renderings from the Tilal Binghatti masterplan, featuring exclusive residential components.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Image 1 -->
+                <div class="group relative overflow-hidden rounded-3xl premium-border shadow-sm bg-gray-50 h-[380px] transition-transform duration-300 hover:scale-[1.01]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://lh3.googleusercontent.com/d/1sdw_hQz1Yx5tF3VaKWVn-53xvaOofkm5" alt="Central Park and Green Corridors" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" onerror="this.src='https://placehold.co/800x600/0f1433/ffffff?text=Central+Park+Corridors'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ghaderi-blue/90 via-ghaderi-blue/20 to-transparent p-6 flex flex-col justify-end text-white">
+                        <span class="text-[10px] uppercase font-bold tracking-widest text-ghaderi-gold">Aira Realm</span>
+                        <h4 class="font-serif text-lg mt-1 font-semibold">Central Park & Green Corridors</h4>
+                        <p class="text-xs text-gray-300 mt-1">1.6km cycling & jogging loops weaving between luxury residential layouts.</p>
+                    </div>
+                </div>
+
+                <!-- Image 2 -->
+                <div class="group relative overflow-hidden rounded-3xl premium-border shadow-sm bg-gray-50 h-[380px] transition-transform duration-300 hover:scale-[1.01]" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://lh3.googleusercontent.com/d/1c0_h51Yskpqz5iGVeB6UvdVdd7Sbkxcs" alt="Resort-style Swimmable Lagoons" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" onerror="this.src='https://placehold.co/800x600/0f1433/ffffff?text=Pearl+Beach+Lagoons'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ghaderi-blue/90 via-ghaderi-blue/20 to-transparent p-6 flex flex-col justify-end text-white">
+                        <span class="text-[10px] uppercase font-bold tracking-widest text-ghaderi-gold">The Sunken Pearl</span>
+                        <h4 class="font-serif text-lg mt-1 font-semibold">12,000 sqm Artificial Shore</h4>
+                        <p class="text-xs text-gray-300 mt-1">Premium wave-generation system and pristine white sand beachfronts.</p>
+                    </div>
+                </div>
+
+                <!-- Image 3 -->
+                <div class="group relative overflow-hidden rounded-3xl premium-border shadow-sm bg-gray-50 h-[380px] transition-transform duration-300 hover:scale-[1.01] md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://lh3.googleusercontent.com/d/1neB2KMGcMi5xqz5tql2W9KllHXuYwfE8" alt="Double Height Living" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" onerror="this.src='https://placehold.co/800x600/0f1433/ffffff?text=Double-Height+Living'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ghaderi-blue/90 via-ghaderi-blue/20 to-transparent p-6 flex flex-col justify-end text-white">
+                        <span class="text-[10px] uppercase font-bold tracking-widest text-ghaderi-gold">Architectural Excellence</span>
+                        <h4 class="font-serif text-lg mt-1 font-semibold">8-Meter Height Living Volumes</h4>
+                        <p class="text-xs text-gray-300 mt-1">Bespoke Italian Arbescato Orobico marble walls & crystalline glass views.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [SECTION 2 — WHY THIS PROJECT] -->
+    <section class="py-20 px-6 md:px-12 bg-white border-t border-gray-100">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <div class="text-center space-y-4" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-ghaderi-gold">Exquisite Opportunity</span>
+                <h2 class="font-serif text-3xl md:text-5xl text-ghaderi-blue">Dubai's most anticipated villa launch</h2>
+            </div>
+            
+            <p class="text-gray-600 text-lg leading-relaxed text-center max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Binghatti built its name on landmark towers — including partnerships with Bugatti and Mercedes-Benz. Tilal Binghatti is the developer's first-ever villa community, and Phase 1 is limited to just 188 homes.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+                <div class="p-8 border border-gray-100 rounded-2xl bg-gray-50/50 space-y-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-ghaderi-gold text-2xl"><i class="fa-solid fa-tags"></i></div>
+                    <h3 class="font-serif text-xl font-bold">Launch Entry</h3>
+                    <p class="text-sm text-gray-600">4-bedroom villas from AED 4,300,000</p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-2xl bg-gray-50/50 space-y-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-ghaderi-gold text-2xl"><i class="fa-solid fa-maximize"></i></div>
+                    <h3 class="font-serif text-xl font-bold">Uncompromising Space</h3>
+                    <p class="text-sm text-gray-600">Double-height ceilings, private elevator, private garden</p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-2xl bg-gray-50/50 space-y-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-ghaderi-gold text-2xl"><i class="fa-solid fa-tree"></i></div>
+                    <h3 class="font-serif text-xl font-bold">Sanctuary Scale</h3>
+                    <p class="text-sm text-gray-600">17 million sq ft masterplan — 40% green space, resort-style lagoons</p>
+                </div>
+            </div>
+
+            <div class="bg-ghaderi-blue text-white rounded-3xl p-8 flex flex-col md:flex-row justify-between items-center gap-6" data-aos="zoom-in">
+                <div class="space-y-1">
+                    <h4 class="font-serif text-2xl font-semibold">Premium Gated Framework</h4>
+                    <p class="text-sm text-gray-300">Gated community with retail, parks, and family amenities</p>
+                </div>
+                <div class="bg-white/10 px-6 py-3 rounded-xl border border-white/20 text-center">
+                    <span class="block text-xs uppercase tracking-widest text-ghaderi-gold font-bold">Est. Handover</span>
+                    <span class="font-serif text-lg font-bold">December 2028</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [SECTION 3 — THE NUMBERS THAT MATTER] -->
+    <section class="py-20 px-6 md:px-12 bg-gray-50 border-t border-b border-gray-100">
+        <div class="max-w-5xl mx-auto space-y-12">
+            <div class="text-center space-y-3" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-ghaderi-gold">Calculated Real Estate</span>
+                <h2 class="font-serif text-3xl md:text-5xl text-ghaderi-blue">The numbers that matter</h2>
+                <p class="text-gray-500 text-sm max-w-md mx-auto">Built for investors as much as families</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                <!-- Staged Payment Card -->
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 space-y-6" data-aos="fade-right">
+                    <span class="text-xs font-bold uppercase tracking-wider text-ghaderi-gold block">Flexible Acquisition</span>
+                    <h3 class="font-serif text-2xl font-bold">Staged payment plan</h3>
+                    <div class="grid grid-cols-3 gap-2 text-center">
+                        <div class="p-3 bg-gray-50 rounded-xl">
+                            <span class="block text-xl font-bold font-serif text-ghaderi-blue">10%</span>
+                            <span class="text-[10px] text-gray-500 uppercase font-semibold">Down</span>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-xl">
+                            <span class="block text-xl font-bold font-serif text-ghaderi-blue">50%</span>
+                            <span class="text-[10px] text-gray-500 uppercase font-semibold">Construction</span>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-xl">
+                            <span class="block text-xl font-bold font-serif text-ghaderi-blue">40%</span>
+                            <span class="text-[10px] text-gray-500 uppercase font-semibold">Handover</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-500">Your capital is staged, not front-loaded. Reserves start at <strong>AED 100,000</strong> to secure your exact residential unit choice.</p>
+                </div>
+
+                <!-- Golden Visa Card -->
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6" data-aos="fade-left">
+                    <div class="space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-ghaderi-gold block">Sovereignty Benefits</span>
+                        <h3 class="font-serif text-2xl font-bold">UAE Golden Visa eligible</h3>
+                        <p class="text-sm text-gray-500">Every single Phase 1 villa clears the 10-year residency threshold instantly upon validation of off-plan registration values.</p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold tracking-widest uppercase text-ghaderi-blue">
+                        <span>10-Year Residency Threshold</span>
+                        <i class="fa-solid fa-passport text-ghaderi-gold text-lg"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Operational Context Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-gray-600">
+                <div class="bg-white p-6 rounded-2xl border border-gray-150 space-y-2" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-ghaderi-blue font-bold block"><i class="fa-solid fa-graduation-cap mr-2"></i>Target Tenant Base</span>
+                    <p class="text-xs text-gray-500">The community sits beside Dubai Academic City's 25+ universities and the expanding Silicon Oasis tech corridor.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-150 space-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <span class="text-ghaderi-blue font-bold block"><i class="fa-solid fa-train-subway mr-2"></i>Blue Line Metro (2029)</span>
+                    <p class="text-xs text-gray-500">Strategically planned to serve this specific corridor, securing long-term capital appreciation milestones.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-150 space-y-2" data-aos="fade-up" data-aos-delay="300">
+                    <span class="text-ghaderi-blue font-bold block"><i class="fa-solid fa-gavel mr-2"></i>100% Freehold Rights</span>
+                    <p class="text-xs text-gray-500">Full ownership rights guaranteed for all nationalities, fully registered at the Dubai Land Department in your name.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [SECTION 4 — THE STRAIGHT ANSWERS] -->
+    <section class="py-20 px-6 md:px-12 bg-white">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <div class="text-center space-y-3" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-ghaderi-gold">DLD Compliance & Buying</span>
+                <h2 class="font-serif text-3xl md:text-5xl text-ghaderi-blue">Buying from the UK or within the UAE — what you should know</h2>
+            </div>
+
+            <div class="space-y-6 pt-4">
+                <!-- Q1 -->
+                <div class="border-b border-gray-100 pb-6 space-y-2" data-aos="fade-up">
+                    <h3 class="font-serif text-lg font-bold text-ghaderi-blue flex items-start gap-3">
+                        <span class="text-ghaderi-gold">01.</span>
+                        <span>Is my money protected?</span>
+                    </h3>
+                    <p class="text-sm text-gray-600 pl-8 leading-relaxed">
+                        Every off-plan payment goes into a DLD-regulated escrow account released against construction progress — not into the developer's general funds. This applies to every buyer, from every country.
+                    </p>
+                </div>
+
+                <!-- Q2 -->
+                <div class="border-b border-gray-100 pb-6 space-y-2" data-aos="fade-up">
+                    <h3 class="font-serif text-lg font-bold text-ghaderi-blue flex items-start gap-3">
+                        <span class="text-ghaderi-gold">02.</span>
+                        <span>I'm in the UK. Can I really buy without flying out?</span>
+                    </h3>
+                    <p class="text-sm text-gray-600 pl-8 leading-relaxed">
+                        Yes. Viewings, documentation, and Dubai Land Department registration can all be completed remotely. We act as your team on the ground — you never sign anything you haven't had explained.
+                    </p>
+                </div>
+
+                <!-- Q3 -->
+                <div class="border-b border-gray-100 pb-6 space-y-2" data-aos="fade-up">
+                    <h3 class="font-serif text-lg font-bold text-ghaderi-blue flex items-start gap-3">
+                        <span class="text-ghaderi-gold">03.</span>
+                        <span>I'm in the UAE. Why buy here instead of an established community?</span>
+                    </h3>
+                    <p class="text-sm text-gray-600 pl-8 leading-relaxed">
+                        Entry price. Phase 1 launch pricing is the lowest this community will ever be — established villa communities ask considerably more for comparable built-up area. You trade waiting time for first-mover pricing, on a staged payment plan instead of a full mortgage from day one.
+                    </p>
+                </div>
+
+                <!-- Q4 -->
+                <div class="border-b border-gray-100 pb-6 space-y-2" data-aos="fade-up">
+                    <h3 class="font-serif text-lg font-bold text-ghaderi-blue flex items-start gap-3">
+                        <span class="text-ghaderi-gold">04.</span>
+                        <span>Do I fully own it?</span>
+                    </h3>
+                    <p class="text-sm text-gray-600 pl-8 leading-relaxed">
+                        Yes — Tilal Binghatti is 100% freehold for all nationalities.
+                    </p>
+                </div>
+
+                <!-- Q5 -->
+                <div class="pb-4 space-y-2" data-aos="fade-up">
+                    <h3 class="font-serif text-lg font-bold text-ghaderi-blue flex items-start gap-3">
+                        <span class="text-ghaderi-gold">05.</span>
+                        <span>Is this a guaranteed return?</span>
+                    </h3>
+                    <p class="text-sm text-gray-600 pl-8 leading-relaxed">
+                        No off-plan purchase is — and anyone who tells you otherwise is selling, not advising. The brochure includes the full picture. If this project isn't right for your goals, we'll tell you that too.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [SECTION 5 — WHO YOU'RE DEALING WITH] -->
+    <section class="py-20 px-6 md:px-12 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-4 text-center md:text-left space-y-2" data-aos="fade-right">
+                <span class="block text-xs uppercase tracking-widest text-ghaderi-gold font-bold">Licensed Brokerage</span>
+                <h2 class="font-serif text-3xl md:text-4xl text-ghaderi-blue leading-tight">Ghaderi Realty Dubai</h2>
+                <div class="w-16 h-1 bg-ghaderi-blue mx-auto md:mx-0 mt-4 rounded"></div>
+            </div>
+            
+            <div class="md:col-span-8 space-y-6" data-aos="fade-left">
+                <h3 class="font-serif text-2xl font-semibold text-ghaderi-blue italic">Honest advice. Top area specialists. Real results.</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    We're a Dubai-licensed brokerage known for telling clients the truth — even when it costs us the deal. Download the brochure, and one of our licensed advisors will follow up by phone or email to walk you through availability, the payment schedule, and whether this project actually fits your goals. Straight answers, in plain English.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- [SECTION 6 — FINAL CTA] -->
+    <section class="py-20 px-6 md:px-12 bg-ghaderi-blue text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-slate-900/10"></div>
+        
+        <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            
+            <div class="lg:col-span-7 space-y-6" data-aos="fade-up">
+                <h2 class="font-serif text-3xl md:text-5xl text-white">Get the brochure now</h2>
+                <p class="text-gray-300 text-sm md:text-base max-w-xl leading-relaxed">
+                    Phase 1 is limited to 188 villas. When they're allocated, launch pricing goes with them. Enter your details to get instant access.
+                </p>
+            </div>
+
+            <div class="lg:col-span-5" data-aos="fade-up" data-aos-delay="200">
+                <div id="ctaFormContainer" class="bg-white text-ghaderi-blue border border-gray-100 rounded-3xl p-8 luxury-shadow relative transition-all duration-500">
+                    <form id="ctaForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-ghaderi-blue uppercase tracking-wider mb-1.5" for="ctaName">Full name</label>
+                            <input type="text" id="ctaName" required placeholder="John Doe" 
+                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-ghaderi-blue focus:ring-1 focus:ring-ghaderi-blue outline-none transition text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-ghaderi-blue uppercase tracking-wider mb-1.5" for="ctaEmail">Email address</label>
+                            <input type="email" id="ctaEmail" required placeholder="john@example.com" 
+                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-ghaderi-blue focus:ring-1 focus:ring-ghaderi-blue outline-none transition text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-ghaderi-blue uppercase tracking-wider mb-1.5" for="ctaPhone">Phone number</label>
+                            <div class="flex gap-2">
+                                <select id="ctaCountryCode" required class="w-[38%] sm:w-auto flex-shrink-0 text-ellipsis overflow-hidden px-2 sm:px-3 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-sm cursor-pointer focus:border-ghaderi-blue">
+                                    <option value="+44">🇬🇧 UK (+44)</option>
+                                    <option value="+971" selected>🇦🇪 UAE (+971)</option>
+                                    <option value="" disabled>──────────</option>
+                                    <option value="+1">🇺🇸 US (+1)</option>
+                                    <option value="+1">🇨🇦 Canada (+1)</option>
+                                    <option value="+49">🇩🇪 Germany (+49)</option>
+                                    <option value="+33">🇫🇷 France (+33)</option>
+                                    <option value="+91">🇮🇳 India (+91)</option>
+                                    <option value="+92">🇵🇰 Pakistan (+92)</option>
+                                    <option value="+966">🇸🇦 Saudi Arabia (+966)</option>
+                                    <option value="+974">🇶🇦 Qatar (+974)</option>
+                                    <option value="+968">🇴🇲 Oman (+968)</option>
+                                    <option value="+965">🇰🇼 Kuwait (+965)</option>
+                                    <option value="+973">🇧🇭 Bahrain (+973)</option>
+                                </select>
+                                <input type="tel" id="ctaPhone" required placeholder="50 123 4567" 
+                                    class="w-full flex-1 px-3 sm:px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-ghaderi-blue focus:ring-1 focus:ring-ghaderi-blue outline-none transition text-sm">
+                            </div>
+                        </div>
+
+                        <!-- Dynamic GDPR Checkbox bottom block -->
+                        <div id="ctaGdprContainer" class="hidden mt-2 p-3 bg-gray-50 rounded-xl border border-gray-100 transition-all duration-300">
+                            <label class="flex items-start gap-2.5 cursor-pointer">
+                                <input type="checkbox" id="ctaGdprConsent" class="mt-1 rounded border-gray-300 text-ghaderi-blue focus:ring-ghaderi-blue h-4 w-4">
+                                <span class="text-[11px] text-gray-500 leading-relaxed">
+                                    I consent to Ghaderi Realty storing my contact details and contacting me regarding Tilal Binghatti under GDPR guidelines.
+                                </span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="w-full bg-ghaderi-blue hover:bg-slate-800 text-white font-bold py-4 px-6 rounded-xl transition duration-300 shadow-md flex items-center justify-center gap-3 mt-4">
+                            <span>Download the Brochure</span>
+                            <i class="fa-solid fa-arrow-down-long text-xs"></i>
+                        </button>
+                    </form>
+
+                    <p id="ctaDisclaimerText" class="text-[11px] text-gray-500 mt-4 leading-relaxed italic">
+                        Your download unlocks instantly. One of our licensed advisors will also reach out by phone or email to answer your questions — no pressure, no chasing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [FOOTER] -->
+    <footer class="bg-slate-950 text-gray-400 py-12 px-6 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left space-y-2">
+                <span class="font-serif text-lg font-bold tracking-wider text-white uppercase block">
+                    Ghaderi Realty Dubai
+                </span>
+                <p class="text-xs">
+                    📞 +971 58 598 3520 · ✉ info@ghaderiestate.com
+                </p>
+            </div>
+            <div class="text-xs text-center md:text-right space-y-2 max-w-md">
+                <p>© 2026 Ghaderi Realty Dubai. All rights reserved. | <a href="https://rogworks.com/privacy-policy" target="_blank" class="hover:text-white transition">Privacy Policy</a></p>
+                <p class="text-gray-500 text-[11px]">
+                    By submitting this form you agree to be contacted by Ghaderi Realty Dubai regarding this project. Official Representative for the Tilal Binghatti Residence Collection. RERA Registered Brokerage.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Loading Overlay Spinner -->
+    <div id="loaderOverlay" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 flex items-center justify-center hidden">
+        <div class="bg-white p-8 rounded-3xl max-w-sm w-full mx-4 text-center space-y-6 shadow-2xl">
+            <div class="relative flex items-center justify-center">
+                <div class="animate-spin rounded-full h-16 w-16 border-t-2 border-b-2 border-ghaderi-blue"></div>
+                <div class="absolute animate-spin rounded-full h-10 w-10 border-r-2 border-l-2 border-ghaderi-gold" style="animation-direction: reverse;"></div>
+            </div>
+            <div>
+                <h3 class="font-serif text-lg font-bold text-ghaderi-blue">Securing Delivery...</h3>
+                <p class="text-xs text-gray-500 mt-2">Connecting to direct secure transfer stream...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS Animation Library Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        // Initializing the scroll layout engine with premium, smooth curves.
+        AOS.init({
+            duration: 800,
+            easing: 'cubic-bezier(0.16, 1, 0.3, 1)', // Apple-style premium fluid curve
+            once: true, // Animation triggers once when scrolling down
+            offset: 80 // Triggers slightly before the element hits the view
+        });
+    </script>
+
+    <!-- API Logic scripts -->
+    <script>
+        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbySvh13-AYpa3j2_aZfHYRxi6kkuJQpNrEENhejoAbsGg_Vk_yoqETNeicCPjOL9GYX/exec";
+
+        // ==========================================
+        // DYNAMIC GDPR COMPLIANCE SCRIPT FOR UK/EU
+        // ==========================================
+        const euCountryCodes = ['+44', '+49', '+33']; // UK, Germany, France
+
+        function handleGdprVisibility(selectId, containerId, checkboxId) {
+            const selectEl = document.getElementById(selectId);
+            const containerEl = document.getElementById(containerId);
+            const checkboxEl = document.getElementById(checkboxId);
+
+            if (selectEl && containerEl && checkboxEl) {
+                if (euCountryCodes.includes(selectEl.value)) {
+                    containerEl.classList.remove('hidden');
+                    checkboxEl.required = true;
+                } else {
+                    containerEl.classList.add('hidden');
+                    checkboxEl.required = false;
+                    checkboxEl.checked = false; // Reset if country changes
+                }
+            }
+        }
+
+        // Add dynamically updated triggers
+        document.getElementById('heroCountryCode').addEventListener('change', () => {
+            handleGdprVisibility('heroCountryCode', 'heroGdprContainer', 'heroGdprConsent');
+        });
+        document.getElementById('ctaCountryCode').addEventListener('change', () => {
+            handleGdprVisibility('ctaCountryCode', 'ctaGdprContainer', 'ctaGdprConsent');
+        });
+
+        // Initialize state check on page load
+        handleGdprVisibility('heroCountryCode', 'heroGdprContainer', 'heroGdprConsent');
+        handleGdprVisibility('ctaCountryCode', 'ctaGdprContainer', 'ctaGdprConsent');
+
+        // ==========================================
+        // DYNAMIC CONVERSION SUBMIT MECHANICS
+        // ==========================================
+        const loader = document.getElementById('loaderOverlay');
+
+        // Form post handler function
+        async function handleLeadForm(event, nameInputId, emailInputId, phoneInputId, selectId, containerId) {
+            event.preventDefault();
+            
+            const nameVal = document.getElementById(nameInputId).value.trim();
+            const emailVal = document.getElementById(emailInputId).value.trim();
+            const countryCodeVal = document.getElementById(selectId).value;
+            const phoneVal = document.getElementById(phoneInputId).value.trim();
+            
+            // Prepend a single quote directly to prevent spreadsheet formula calculation errors
+            const fullPhone = `'${countryCodeVal} ${phoneVal}`;
+
+            // Trigger loader transition
+            loader.classList.remove('hidden');
+
+            const payload = {
+                name: nameVal,
+                email: emailVal,
+                phone: fullPhone,
+                brochure: "Requested Brochure"
+            };
+
+            try {
+                // Post directly to Apps Script with no-cors standard compatibility
+                await fetch(APPS_SCRIPT_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+            } catch (err) {
+                console.warn("Cross-Origin redirect processed");
+            }
+
+            // Hide loader
+            loader.classList.add('hidden');
+
+            // Construct thank you message without the download button
+            const submissionHtml = `
+                <div class="space-y-6 text-center animate-fade-in font-sans">
+                    <div class="w-16 h-16 bg-emerald-50 rounded-full flex items-center justify-center mx-auto text-emerald-600">
+                        <i class="fa-solid fa-circle-check text-4xl"></i>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-ghaderi-blue">Your Brochure is on the way</h3>
+                        <p class="text-xs text-gray-500 leading-relaxed max-w-sm mx-auto">
+                            Thank you — the official brochure has been sent directly to your inbox. One of our licensed area specialists will contact you shortly by phone or email to answer your questions.
+                        </p>
+                    </div>
+
+                    <!-- Instant Communication Bridge -->
+                    <div class="border-t border-gray-150 pt-4 space-y-2">
+                        <span class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest">Can't wait? Reach us now:</span>
+                        <div class="flex flex-col sm:flex-row justify-center items-center gap-3 text-xs font-semibold text-ghaderi-blue">
+                            <a href="tel:+971585983520" class="hover:text-ghaderi-gold transition"><i class="fa-solid fa-phone mr-1"></i> +971 58 598 3520</a>
+                            <span class="hidden sm:inline text-gray-300">|</span>
+                            <a href="https://wa.me/971585983520?text=I%20just%20registered%20for%20the%20Tilal%20Binghatti%20Brochure" target="_blank" class="hover:text-emerald-600 transition"><i class="fa-brands fa-whatsapp mr-1 text-emerald-500 font-bold"></i> WhatsApp us</a>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // Transition BOTH forms simultaneously
+            document.getElementById('heroFormContainer').innerHTML = submissionHtml;
+            document.getElementById('ctaFormContainer').innerHTML = submissionHtml;
+        }
+
+        // Add event listeners
+        document.getElementById('heroForm').addEventListener('submit', (e) => {
+            handleLeadForm(e, 'heroName', 'heroEmail', 'heroPhone', 'heroCountryCode', 'heroFormContainer');
+        });
+        document.getElementById('ctaForm').addEventListener('submit', (e) => {
+            handleLeadForm(e, 'ctaName', 'ctaEmail', 'ctaPhone', 'ctaCountryCode', 'ctaFormContainer');
+        });
+    </script>
+</body>
+</html>
